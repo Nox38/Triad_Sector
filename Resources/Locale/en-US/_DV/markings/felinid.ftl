@@ -6,15 +6,6 @@ marking-FelinidFluffyTail = Fluffy Tail
 marking-FelinidFluffyTailRings = Fluffy Tail with Rings
 marking-FelinidAlternativeTail = Alternative Wagging Tail
 marking-FelinidAlternativeTail-m_waggingtail_cat_FRONT = Alternative Wagging Tail
-marking-FelinidTiger = Tiger Tail
-marking-FelinidTiger-m_tail_tiger_primary = Primary
-marking-FelinidTiger-m_tail_tiger_secondary = Tip of Tail
-marking-FelinidTiger-m_tail_tiger_tertiary = Stripes
-marking-FelinidTailFoxtail = Fox Tail
-# Triad: missing sublayer keys referenced by _Goobstation/.../felinid.yml
-marking-FelinidTailFoxtail-base_fox_tail = Fox Tail
-marking-FelinidTailFoxtail-base_fox_tail_tip = Tail Tip
-# End Triad
 
 # Triad add
 

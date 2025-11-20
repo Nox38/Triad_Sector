@@ -272,7 +272,7 @@
   id: VulpTail
   bodyPart: Tail
   markingCategory: Tail
-  speciesRestriction: [Vulpkanin, Felinid, SlimePerson] # Triad
+  speciesRestriction: [Vulpkanin, Felinid, SlimePerson, Human] # Triad
   sprites:
     - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
       state: vulp
@@ -283,7 +283,7 @@
   id: VulpTailTip
   bodyPart: Tail
   markingCategory: Tail
-  speciesRestriction: [Vulpkanin, Felinid, SlimePerson] # Triad
+  speciesRestriction: [Vulpkanin, Felinid, SlimePerson, Human] # Triad
   sprites:
     - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
       state: vulp
@@ -294,7 +294,7 @@
   id: VulpTailWag
   bodyPart: Tail
   markingCategory: Tail
-  speciesRestriction: [Vulpkanin, Felinid, SlimePerson] # Triad
+  speciesRestriction: [Vulpkanin, Felinid, SlimePerson, Human] # Triad
   sprites:
     - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
       state: vulp_wag
@@ -305,7 +305,7 @@
   id: VulpTailWagTip
   bodyPart: Tail
   markingCategory: Tail
-  speciesRestriction: [Vulpkanin, Felinid, SlimePerson] # Triad
+  speciesRestriction: [Vulpkanin, Felinid, SlimePerson, Human] # Triad
   sprites:
     - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
       state: vulp_wag
@@ -316,7 +316,7 @@
   id: VulpTailAlt
   bodyPart: Tail
   markingCategory: Tail
-  speciesRestriction: [Vulpkanin, Felinid, SlimePerson] # Triad
+  speciesRestriction: [Vulpkanin, Felinid, SlimePerson, Human] # Triad
   sprites:
     - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
       state: vulp_alt
@@ -327,7 +327,7 @@
   id: VulpTailAltTip
   bodyPart: Tail
   markingCategory: Tail
-  speciesRestriction: [Vulpkanin, Felinid, SlimePerson] # Triad
+  speciesRestriction: [Vulpkanin, Felinid, SlimePerson, Human] # Triad
   sprites:
     - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
       state: vulp_alt
@@ -338,7 +338,7 @@
   id: VulpTailLong
   bodyPart: Tail
   markingCategory: Tail
-  speciesRestriction: [Vulpkanin, Felinid, SlimePerson] # Triad
+  speciesRestriction: [Vulpkanin, Felinid, SlimePerson, Human] # Triad
   sprites:
     - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
       state: long
@@ -349,7 +349,7 @@
   id: VulpTailFox
   bodyPart: Tail
   markingCategory: Tail
-  speciesRestriction: [Vulpkanin, Felinid, SlimePerson] # Triad
+  speciesRestriction: [Vulpkanin, Felinid, SlimePerson, Human] # Triad
   sprites:
     - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
       state: fox
@@ -360,7 +360,7 @@
   id: VulpTailFoxTip
   bodyPart: Tail
   markingCategory: Tail
-  speciesRestriction: [Vulpkanin, Felinid, SlimePerson] # Triad
+  speciesRestriction: [Vulpkanin, Felinid, SlimePerson, Human] # Triad
   sprites:
     - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
       state: fox
@@ -371,7 +371,7 @@
   id: VulpTailFoxWag
   bodyPart: Tail
   markingCategory: Tail
-  speciesRestriction: [Vulpkanin, Felinid, SlimePerson] # Triad
+  speciesRestriction: [Vulpkanin, Felinid, SlimePerson, Human] # Triad
   sprites:
     - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
       state: fox_wag
@@ -382,7 +382,7 @@
   id: VulpTailFoxWagTip
   bodyPart: Tail
   markingCategory: Tail
-  speciesRestriction: [Vulpkanin, Felinid, SlimePerson] # Triad
+  speciesRestriction: [Vulpkanin, Felinid, SlimePerson, Human] # Triad
   sprites:
     - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
       state: fox_wag
@@ -390,46 +390,19 @@
       state: fox_wag-tip
 
 - type: marking
-  id: VulpTailBushy
-  bodyPart: Tail
-  markingCategory: Tail
-  speciesRestriction: [Vulpkanin, SlimePerson] # Triad
-  sprites:
-    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
-      state: bushfluff
-
-- type: marking
-  id: VulpTailBushyWag
-  bodyPart: Tail
-  markingCategory: Tail
-  speciesRestriction: [Vulpkanin, SlimePerson] # Triad
-  sprites:
-    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
-      state: bushfluff_wag
-
-- type: marking
   id: VulpTailCoyote
   bodyPart: Tail
   markingCategory: Tail
-  speciesRestriction: [Vulpkanin, Felinid, SlimePerson] # Triad
+  speciesRestriction: [Vulpkanin, Felinid, SlimePerson, Human] # Triad
   sprites:
     - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
       state: coyote
 
 - type: marking
-  id: VulpTailCoyoteWag
-  bodyPart: Tail
-  markingCategory: Tail
-  speciesRestriction: [Vulpkanin, Felinid, SlimePerson] # Triad
-  sprites:
-    - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
-      state: coyote_wag
-
-- type: marking
   id: VulpTailCorgiWag
   bodyPart: Tail
   markingCategory: Tail
-  speciesRestriction: [Vulpkanin, SlimePerson] # Triad
+  speciesRestriction: [Vulpkanin, SlimePerson, Human] # Triad
   sprites:
     - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
       state: corgi_wag
@@ -438,7 +411,7 @@
   id: VulpTailHusky
   bodyPart: Tail
   markingCategory: Tail
-  speciesRestriction: [Vulpkanin, Felinid, SlimePerson] # Triad
+  speciesRestriction: [Vulpkanin, Felinid, SlimePerson, Human] # Triad
   sprites:
     - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
       state: husky-inner
@@ -449,7 +422,7 @@
   id: VulpTailHuskyAlt
   bodyPart: Tail
   markingCategory: Tail
-  speciesRestriction: [Vulpkanin, Felinid, SlimePerson] # Triad
+  speciesRestriction: [Vulpkanin, Felinid, SlimePerson, Human] # Triad
   sprites:
     - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
       state: husky
@@ -458,7 +431,7 @@
   id: VulpTailFox2
   bodyPart: Tail
   markingCategory: Tail
-  speciesRestriction: [Vulpkanin, Felinid, SlimePerson] # Triad
+  speciesRestriction: [Vulpkanin, Felinid, SlimePerson, Human] # Triad
   sprites:
     - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
       state: fox2
@@ -467,7 +440,7 @@
   id: VulpTailFox3
   bodyPart: Tail
   markingCategory: Tail
-  speciesRestriction: [Vulpkanin, Felinid, SlimePerson] # Triad
+  speciesRestriction: [Vulpkanin, Felinid, SlimePerson, Human] # Triad
   sprites:
     - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
       state: fox3
@@ -478,7 +451,7 @@
   id: VulpTailFennec
   bodyPart: Tail
   markingCategory: Tail
-  speciesRestriction: [Vulpkanin, Felinid, SlimePerson] # Triad
+  speciesRestriction: [Vulpkanin, Felinid, SlimePerson, Human] # Triad
   sprites:
     - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
       state: fennec
@@ -487,7 +460,7 @@
   id: VulpTailOtie
   bodyPart: Tail
   markingCategory: Tail
-  speciesRestriction: [Vulpkanin, Felinid, SlimePerson] # Triad
+  speciesRestriction: [Vulpkanin, Felinid, SlimePerson, Human] # Triad
   sprites:
     - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
       state: otie
@@ -496,7 +469,7 @@
   id: VulpTailFluffy
   bodyPart: Tail
   markingCategory: Tail
-  speciesRestriction: [Vulpkanin, Felinid, SlimePerson] # Triad
+  speciesRestriction: [Vulpkanin, Felinid, SlimePerson, Human] # Triad
   sprites:
     - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
       state: fluffy
@@ -505,7 +478,7 @@
   id: VulpTailDalmatianWag
   bodyPart: Tail
   markingCategory: Tail
-  speciesRestriction: [Vulpkanin, SlimePerson] # Triad
+  speciesRestriction: [Vulpkanin, Felinid, SlimePerson, Human] # Triad
   sprites:
     - sprite: _DV/Mobs/Customization/Vulpkanin/tail_markings.rsi
       state: dalmatian_wag

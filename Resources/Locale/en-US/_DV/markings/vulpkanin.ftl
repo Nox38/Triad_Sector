@@ -141,12 +141,6 @@ marking-VulpTailFoxWagTip-fox_wag = Fox tail (base)
 marking-VulpTailFoxWagTip-fox_wag-tip = Fox tail (tip)
 marking-VulpTailFoxWagTip = Vulpkanin Fox (wag, tip)
 
-marking-VulpTailBushy-bushfluff = Bush tail
-marking-VulpTailBushy = Vulpkanin Bush
-
-marking-VulpTailBushyWag-bushfluff_wag = Bush tail
-marking-VulpTailBushyWag = Vulpkanin Bush (wag)
-
 marking-VulpTailCoyote-coyote = Coyote tail
 marking-VulpTailCoyote = Vulpkanin Coyote
 
