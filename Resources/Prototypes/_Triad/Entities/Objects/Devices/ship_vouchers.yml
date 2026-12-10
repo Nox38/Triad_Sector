@@ -106,8 +106,7 @@
     destroyOnEmpty: true
     consoleTypes: [Security]
     companyName: TDF
-    vessels:
-      # To be used for cruiser sized ships
+    #vessels: To be used for cruiser sized ships
 
 - type: entity
   parent: [BaseShipDSID, BaseClass2AShipContraband]
@@ -125,5 +124,4 @@
     destroyOnEmpty: true
     consoleTypes: [Security]
     companyName: TDF
-    vessels:
-    # To be used for capital sized ships
+    #vessels: To be used for capital sized ships
