@@ -7,9 +7,9 @@
   solids:
     BlankMediPen: 1
   reagents:
-    # Triad: Replaced this with our new version of omnizine
+    # Triad: Replaced this with our new version of omnizine, which has an OD of 20.
     #Omnizine: 25
-    OmnizineTriad: 25
+    OmnizineTriad: 20
     # End Triad
     TranexamicAcid: 5
   recipeType: MedicalAssembler
