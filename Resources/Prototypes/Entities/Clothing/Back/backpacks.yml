@@ -231,7 +231,7 @@
     - 11,0,13,3
   - type: ExplosionResistance # Goobstation
     damageCoefficient: 0.1
-  # Triad Start
+  # Triad Start - Adjusted movement speed of backpack to balance it and added tag.
   - type: Tag
     tags:
     - AdvancedTacticalBackpack
