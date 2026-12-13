@@ -601,7 +601,7 @@
   - !type:AddCompsEffect
     components:
       - type: PlateletFactories
-        intervalSeconds: 1
+        intervalSeconds: 2 # Triad: 1->2 to make it take longer to heal naturally than to seek a doctor.
         damagePerInterval:
           groups:
             Brute: -1.5

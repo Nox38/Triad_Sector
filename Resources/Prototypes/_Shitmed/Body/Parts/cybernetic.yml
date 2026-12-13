@@ -138,10 +138,12 @@
   - type: MovementBodyPart
     walkSpeed: 2.875 # Mono
     sprintSpeed: 5.175 # Mono
-  - type: BodyPart
-    onAdd:
-    - type: NoSlip
-    - type: ProtectedFromStepTriggers
+  # Triad: Removed inherit trapavoider and noslips from speed legs.
+  #- type: BodyPart
+    #onAdd:
+    #- type: NoSlip
+    #- type: ProtectedFromStepTriggers
+  # End Triad
 
 - type: entity
   parent: RightLegCyberneticBase
@@ -152,10 +154,12 @@
   - type: MovementBodyPart
     walkSpeed: 2.875 # Mono
     sprintSpeed: 5.175 # Mono
-  - type: BodyPart
-    onAdd:
-    - type: NoSlip
-    - type: ProtectedFromStepTriggers
+  # Triad: Removed inherit trapavoider and noslips from speed legs.
+  #- type: BodyPart
+    #onAdd:
+    #- type: NoSlip
+    #- type: ProtectedFromStepTriggers
+  # End Triad
 
 - type: entity
   id: DexLeftHand
