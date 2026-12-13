@@ -225,7 +225,7 @@
     sprite: Clothing/Back/Backpacks/ertleader.rsi
   - type: Storage
     grid:
-  # Triad Start
+  # Triad Start - 3x4, 6x4, 3x4 grid shape.
     - 0,0,2,3
     - 4,0,9,3
     - 11,0,13,3
