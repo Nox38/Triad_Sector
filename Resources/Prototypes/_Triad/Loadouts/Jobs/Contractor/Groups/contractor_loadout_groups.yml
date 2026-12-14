@@ -1116,7 +1116,6 @@
   - ContractorEncryptionKeyScience
   fallbacks:
   - ContractorEncryptionKeyTraffic
-  - ContractorEncryptionKeyMedical # Triad: Added medical key as default to stop TDF from default spawning with no shortband or medical key
 
 - type: loadoutGroup
   id: ContractorWallet
