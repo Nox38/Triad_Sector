@@ -1,4 +1,18 @@
 - type: loadoutGroup
+  id: ContractorArmband
+  name: loadout-group-armband
+  minLimit: 0
+  maxLimit: 1
+  loadouts:
+  - ContractorClothingArmbandIFFNeutral
+  - ContractorClothingArmbandIFFGreen
+  - ContractorClothingArmbandIFFRed
+  - ContractorClothingArmbandIFFBlue
+  - ContractorClothingArmbandIFFCyan
+  - ContractorClothingArmbandIFFOrange
+  - ContractorClothingArmbandIFFPurple
+
+- type: loadoutGroup
   id: ContractorJumpsuit
   name: loadout-group-contractor-jumpsuit
   loadouts:
@@ -1102,6 +1116,7 @@
   - ContractorEncryptionKeyScience
   fallbacks:
   - ContractorEncryptionKeyTraffic
+  - ContractorEncryptionKeyMedical # Triad: Added medical key as default to stop TDF from default spawning with no shortband or medical key
 
 - type: loadoutGroup
   id: ContractorWallet
