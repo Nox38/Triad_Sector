@@ -54,6 +54,11 @@
     baseLayerId: MobCyberneticBishopLLeg
   - type: GenerateChildPart
     id: LeftFootCybernetic
+  # Triad: Gave inherit protection from stepping on glass shards to cybernetic legs.
+  - type: BodyPart
+    onAdd:
+    - type: ProtectedFromStepTriggers
+  # End Triad
 
 - type: entity
   abstract: true
@@ -68,6 +73,11 @@
     baseLayerId: MobCyberneticBishopRLeg
   - type: GenerateChildPart
     id: RightFootCybernetic
+  # Triad: Gave inherit protection from stepping on glass shards to cybernetic legs.
+  - type: BodyPart
+    onAdd:
+    - type: ProtectedFromStepTriggers
+  # End Triad
 
 - type: entity
   parent: [ CyberneticPartBase, BaseLeftHand ]
