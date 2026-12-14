@@ -230,6 +230,7 @@
     - 4,0,9,3
     - 11,0,13,3
 # End Triad
+# End Triad
   - type: ExplosionResistance # Goobstation
     damageCoefficient: 0.1
   # Triad Start - Adjusted movement speed of backpack to balance it and added tag.
