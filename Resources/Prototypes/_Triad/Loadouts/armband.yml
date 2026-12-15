@@ -1,41 +1,41 @@
 - type: loadout
-  id: ContractorClothingArmbandIFFNeutral
+  id: ClothingArmbandIFFNeutral
   groupBy: IFF
   equipment:
     leftarmband: ClothingNeckIFFNeutral
 
 - type: loadout
-  id: ContractorClothingArmbandIFFGreen
+  id: ClothingArmbandIFFGreen
   groupBy: IFF
   equipment:
     leftarmband: ClothingNeckIFFGreen
 
 - type: loadout
-  id: ContractorClothingArmbandIFFRed
+  id: ClothingArmbandIFFRed
   groupBy: IFF
   equipment:
     leftarmband: ClothingNeckIFFRed
 
 - type: loadout
-  id: ContractorClothingArmbandIFFBlue
+  id: ClothingArmbandIFFBlue
   groupBy: IFF
   equipment:
     leftarmband: ClothingNeckIFFBlue
 
 - type: loadout
-  id: ContractorClothingArmbandIFFCyan
+  id: ClothingArmbandIFFCyan
   groupBy: IFF
   equipment:
     leftarmband: ClothingNeckIFFCyan
 
 - type: loadout
-  id: ContractorClothingArmbandIFFOrange
+  id: ClothingArmbandIFFOrange
   groupBy: IFF
   equipment:
     leftarmband: ClothingNeckIFFOrange
 
 - type: loadout
-  id: ContractorClothingArmbandIFFPurple
+  id: ClothingArmbandIFFPurple
   groupBy: IFF
   equipment:
     leftarmband: ClothingNeckIFFPurple

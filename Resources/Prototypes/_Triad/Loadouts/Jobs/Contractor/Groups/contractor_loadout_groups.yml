@@ -4,13 +4,13 @@
   minLimit: 0
   maxLimit: 1
   loadouts:
-  - ContractorClothingArmbandIFFNeutral
-  - ContractorClothingArmbandIFFGreen
-  - ContractorClothingArmbandIFFRed
-  - ContractorClothingArmbandIFFBlue
-  - ContractorClothingArmbandIFFCyan
-  - ContractorClothingArmbandIFFOrange
-  - ContractorClothingArmbandIFFPurple
+  - ClothingArmbandIFFNeutral
+  - ClothingArmbandIFFGreen
+  - ClothingArmbandIFFRed
+  - ClothingArmbandIFFBlue
+  - ClothingArmbandIFFCyan
+  - ClothingArmbandIFFOrange
+  - ClothingArmbandIFFPurple
 
 - type: loadoutGroup
   id: ContractorJumpsuit

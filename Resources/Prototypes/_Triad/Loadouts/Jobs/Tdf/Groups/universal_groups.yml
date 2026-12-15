@@ -4,10 +4,10 @@
   minLimit: 0
   maxLimit: 2
   loadouts:
-  - ContractorClothingArmbandIFFOrange
+  - ClothingArmbandIFFOrange
   - ClothingArmbandTDF
   fallbacks:
-  - ContractorClothingArmbandIFFOrange
+  - ClothingArmbandIFFOrange
 
 - type: loadoutGroup
   id: TdfBackpack
