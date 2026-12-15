@@ -55,9 +55,9 @@
   - type: SolutionContainerManager
     solutions:
       beaker:
-        maxVol: 150 # Triad: Nerfed from 300 -> 150
+        maxVol: 100 # Triad: Nerfed from 300 -> 100
   - type: SolutionTransfer
-    maxTransferAmount: 150 # Triad: Nerfed from 300 -> 150
+    maxTransferAmount: 100 # Triad: Nerfed from 300 -> 100
   - type: Item
     size: Tiny
     sprite: _NF/Objects/Specific/Chemistry/vial_bluespace.rsi
