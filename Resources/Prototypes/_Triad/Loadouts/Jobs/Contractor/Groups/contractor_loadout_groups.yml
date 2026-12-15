@@ -1110,7 +1110,7 @@
   maxLimit: 5
   loadouts:
   - ContractorEncryptionKeyTraffic
-  - ContractorEncryptionKeyMedical
+  #- ContractorEncryptionKeyMedical Triad: Made medical channel TDF and MD exclusive
   - ContractorEncryptionKeyCargo
   - ContractorEncryptionKeyEngineering
   - ContractorEncryptionKeyScience
