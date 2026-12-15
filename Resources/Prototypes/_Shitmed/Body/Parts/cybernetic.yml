@@ -52,13 +52,12 @@
     state: "l_leg-combined"
   - type: BodyPart
     baseLayerId: MobCyberneticBishopLLeg
-  - type: GenerateChildPart
-    id: LeftFootCybernetic
-  # Triad: Gave inherit protection from stepping on glass shards to cybernetic legs.
-  - type: BodyPart
+    # Triad: Gave inherit protection from stepping on glass shards to cybernetic legs.
     onAdd:
     - type: ProtectedFromStepTriggers
-  # End Triad
+    # End Triad
+  - type: GenerateChildPart
+    id: LeftFootCybernetic
 
 - type: entity
   abstract: true
@@ -71,13 +70,12 @@
     state: "r_leg-combined"
   - type: BodyPart
     baseLayerId: MobCyberneticBishopRLeg
-  - type: GenerateChildPart
-    id: RightFootCybernetic
-  # Triad: Gave inherit protection from stepping on glass shards to cybernetic legs.
-  - type: BodyPart
+    # Triad: Gave inherit protection from stepping on glass shards to cybernetic legs.
     onAdd:
     - type: ProtectedFromStepTriggers
-  # End Triad
+    # End Triad
+  - type: GenerateChildPart
+    id: RightFootCybernetic
 
 - type: entity
   parent: [ CyberneticPartBase, BaseLeftHand ]
