@@ -13,7 +13,7 @@
   shuttlePath: /SharedMaps/_Triad/Shuttles/TDF/basilisk.yml
   guidebookPage: Null
   class:
-  - Cruiser
+  - Combat
   engine:
   - AME
 
